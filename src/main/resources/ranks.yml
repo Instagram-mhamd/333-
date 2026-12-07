@@ -1,0 +1,17 @@
+default-rank: MEMBER
+
+ranks:
+  OWNER:
+    display: "&6&lOWNER"
+    weight: 1
+  ADMIN:
+    display: "&c&lADMIN"
+    weight: 2
+  VIP:
+    display: "&9&lVIP"
+    weight: 3
+  MEMBER:
+    display: "&fMEMBER"
+    weight: 4
+
+players: {}

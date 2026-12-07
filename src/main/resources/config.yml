@@ -1,0 +1,37 @@
+server:
+  display-name: "&c&lKIRO HARDCORE"
+
+spawn-protection:
+  radius: 50
+  op-bypass: true
+
+deathban:
+  duration-minutes: 60
+
+scoreboard:
+  update-interval-ticks: 20
+
+item-stacking:
+  enabled: true
+  radius: 5.0
+  max-stack-size: 2048
+
+blocked-commands:
+  - tp
+  - tpa
+  - tpahere
+  - tpaccept
+  - tpdeny
+  - tphere
+  - tppos
+  - home
+  - homes
+  - sethome
+  - delhome
+  - warp
+  - warps
+  - setwarp
+  - delwarp
+  - back
+  - rtp
+  - wild

@@ -1,0 +1,31 @@
+name: KiroHardcoreCore
+version: 1.0.0
+main: com.kiro.hardcore.KiroHardcoreCore
+api-version: '1.21'
+author: Abdulrahman
+description: Lightweight all-in-one Hardcore core plugin.
+libraries:
+  - org.xerial:sqlite-jdbc:3.46.1.0
+
+commands:
+  setspawn:
+    description: Set the main server spawn point with automatic protection.
+    usage: /setspawn
+    permission: kirohardcore.op
+  ranks:
+    description: Open the rank management GUI or set a player rank.
+    usage: /ranks [player] [rank]
+    permission: kirohardcore.op
+  deathbans:
+    description: Open the active deathbans GUI.
+    usage: /deathbans
+    permission: kirohardcore.op
+  unban:
+    description: Unban a deathbanned player.
+    usage: /unban <player>
+    permission: kirohardcore.op
+
+permissions:
+  kirohardcore.op:
+    description: Grants access to all KiroHardcoreCore operator commands.
+    default: op
